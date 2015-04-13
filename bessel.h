@@ -27,6 +27,16 @@
 #include <complex>
 #include <vector>
 namespace nmie {
-  std::vector< std::complex<double> > bessel_j(int n, std::complex<double> rho);
-  std::vector< std::complex<double> > bessel_y(int n, std::complex<double> rho);
+  namespace bessel {
+    std::vector< std::complex<double> > bessel_j(int n, std::complex<double> rho);
+    std::vector< std::complex<double> > bh_bessel_j(int n, std::complex<double> rho);
+    void csphjy (int n, std::complex<double>z, int& nm,
+		 std::vector< std::complex<double> >& csj,
+		 std::vector< std::complex<double> >& cdj,
+		 std::vector< std::complex<double> >& csy,
+		 std::vector< std::complex<double> >& cdy );
+    double envj (int n, double x );
+    int msta2 ( double x, int n, int mp );
+    int  msta1 ( double x, int mp );
+  }  // end of namespace bessel
 }  // end of namespace nmie
