@@ -52,7 +52,7 @@ m[0, 0] = 2.0
 
 npts = 501
 
-scan = np.linspace(-2.0*x[0, 0], 2.0*x[0, 0], npts)
+scan = np.linspace(-1.5*x[0, 0], 1.5*x[0, 0], npts)
 
 coordX, coordY = np.meshgrid(scan, scan)
 coordX.resize(npts*npts)
