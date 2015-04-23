@@ -110,8 +110,8 @@ try:
     pos = list(cbar.ax.get_position().bounds)
     fig.text(pos[0] - 0.02, 0.925, '|E|/|E$_0$|', fontsize = 14)
 
-    plt.xlabel('X')
-    plt.ylabel('Y')
+    plt.xlabel('X ( $\mu$m )')
+    plt.ylabel('Y ( $\mu$m )')
 
     # This part draws the nanoshell
 #    from matplotlib import patches
