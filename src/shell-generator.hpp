@@ -49,6 +49,7 @@ namespace shell_generator {
     void Init();
     double Integrate();
     double IntegrateGauss(double charge, double dist);
+    double IntegrateGaussSimple(double charge, double dist);
     void PrintVerts();
     void Refine();
     void Rescale(double scale);
@@ -59,6 +60,7 @@ namespace shell_generator {
     std::vector<std::vector< std::complex<double> > > E_, H_;
     double edge_length_ = 0.0;
     double face_area_ = 0.0;
+    double per_vertice_area_ = 0.0;
     std::vector< std::vector<double> > vertices_;
     std::vector< std::vector<long int> > edges_;
     std::vector< std::vector<long int> > faces_;
