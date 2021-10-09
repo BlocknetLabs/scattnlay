@@ -1,6 +1,7 @@
 <template>
   <q-page class="row items-center justify-evenly">
-<!--    Your code-->
+    <!--    Your code-->
+    <h4>Spectrum</h4>
     <input-with-units
         v-model:input-result="someValue"
         v-model:is-showing-help="isShowingHelpForInputWithUnits"
@@ -34,7 +35,6 @@ export default defineComponent({
   components: {InputWithUnits },
   setup() {
     const $store = useStore()
-    console.log( 'store value',$store.state.guiRuntime.isShowingHelpForInputWithUnits)
     let someValue = ref(10);
     let someExpr = ref('10');
     // InputWithUnits component will disable showing help after first input
