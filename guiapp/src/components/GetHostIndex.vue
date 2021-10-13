@@ -1,6 +1,6 @@
 <template>
   <div class="row">
-    <div class="col-xs-12 col-sm-auto text-weight-bold text-left q-px-md q-py-sm">
+    <div class="col-xs-12 col-sm-auto text-weight-bold text-center q-px-md q-py-sm">
       Host media
     </div>
     <div class="col-xs-auto col-sm">
@@ -42,8 +42,10 @@ export default defineComponent({
     let simulationSetupGui = reactive(cloneDeep($store.state.simulationSetup.gui))
     const unsubscribe = $store.subscribe((mutation, /*state*/) => {
       if (mutation.type === 'simulationSetup/setGuiState') {
-        // simulationSetupGui = cloneDeep($store.state.simulationSetup.gui)
-        simulationSetupGui.hostIndex = $store.state.simulationSetup.gui.hostIndex
+        let key: keyof typeof simulationSetupGui
+        for (key in simulationSetupGui) {
+          simulationSetupGui[key] = $store.state.simulationSetup.gui[key]
+        }
       }
     })
     onBeforeUnmount(()=>unsubscribe())
